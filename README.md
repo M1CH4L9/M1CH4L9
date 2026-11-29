@@ -28,17 +28,6 @@
 | 🔎 **[Business Leads Scraper](https://github.com/M1CH4L9/Google-maps-scraper)** | A TypeScript tool using the Google Places API to find businesses and export results to CSV. |
 | 🎵 **[Melody Guess](https://melody-guess-lake.vercel.app/)** | A Spotify-based music guessing game built with Next.js and TypeScript. Private source code. |
 
-## GitHub activity
-
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=M1CH4L9&show_icons=true&hide_border=true&hide_rank=true&theme=tokyonight" alt="Michał's GitHub statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=M1CH4L9&layout=compact&langs_count=7&size_weight=0.5&count_weight=0.5&exclude_repo=SWB&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=M1CH4L9&theme=tokyonight&hide_border=true&ring=A78BFA&fire=F472B6" alt="GitHub contribution streak" />
-</p>
-
 ## Connect with me
 
 <p align="center">
