@@ -25,9 +25,9 @@
 | Project | What it does |
 | :--- | :--- |
 | 📝 **notatnikpja** | An Astro and PostgreSQL notes platform with Markdown, user accounts, and sharing. [Live site](https://website-notes-psi.vercel.app/) · [Source](https://github.com/M1CH4L9/website-notes) |
-| 🎵 **Melody Guess** | A Next.js music guessing game built around Spotify playlists. [Website](https://melody-guess-lake.vercel.app/) · [Try demo](https://melody-guess-lake.vercel.app/demo) · *Private source* |
+| 🎵 **Melody Guess** | A Next.js music guessing game built around Spotify playlists. [Website](https://melody-guess-lake.vercel.app/) · *Private source* |
 | 🔎 **Business Leads Scraper** | A TypeScript tool using the Google Places API to find businesses without websites and export leads to CSV. [Source](https://github.com/M1CH4L9/Google-maps-scraper) |
-| 🖼️ **Steganography** | A C++ project for hiding and retrieving messages in BMP, PNG, and PPM images. [Source](https://github.com/M1CH4L9/Steganography) |
+| 📱 **Notemobile** | An offline-first Android notes app built with React Native, Expo, and SQLite. Markdown, checklists, PDF export, and customizable themes. *Private source for now* |
 
 ## Connect with me
 
