@@ -32,7 +32,7 @@
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=M1CH4L9&show_icons=true&hide_border=true&hide_rank=true&theme=tokyonight" alt="Michał's GitHub statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=M1CH4L9&layout=compact&langs_count=7&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=M1CH4L9&layout=compact&langs_count=7&size_weight=0.5&count_weight=0.5&exclude_repo=SWB&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
 </p>
 
 <p align="center">
