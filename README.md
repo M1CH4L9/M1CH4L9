@@ -8,8 +8,7 @@
 
 - 🎓 Studying Computer Science at the Polish-Japanese Academy of Information Technology (PJATK).
 - 🛠️ I build web apps, handy tools, and projects that help me learn by doing.
-- 🤝 Working with friends at [Devperium](https://devperium.pl/), where we design and develop modern websites.
-- 🎧 Outside of coding: music, games, and ideas I probably want to turn into side projects.
+- 🤝 Currently working at [Devperium](https://devperium.pl/), where we design and develop modern websites.
 
 ## Tech I work with
 
