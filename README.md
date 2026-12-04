@@ -32,9 +32,9 @@
 ## Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/micha%C5%82-berlak-b78aab389/"><img src="https://img.shields.io/badge/LinkedIn-292638?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/micha%C5%82-berlak-b78aab389/"><img src="https://img.shields.io/badge/LinkedIn-292638?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij48cGF0aCBmaWxsPSIjQzRCNUZEIiBkPSJNMjIgMEgyQy45IDAgMCAuOSAwIDJ2MjBjMCAxLjEuOSAyIDIgMmgyMGMxLjEgMCAyLS45IDItMlYyYzAtMS4xLS45LTItMi0yWk03IDIwSDMuNVY5SDd2MTFaTTUuMjUgNy40YTIgMiAwIDEgMSAwLTQgMiAyIDAgMCAxIDAgNFpNMjAuNSAyMEgxN3YtNmMwLTEuNS0uNS0yLjQtMS44LTIuNC0xLjUgMC0yLjIgMS0yLjIgMi40djZIOS41VjlIMTN2MS41Yy42LTEgMS43LTEuOCAzLjQtMS44IDIuOCAwIDQuMSAxLjcgNC4xIDQuN1YyMFoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:michalber2005@gmail.com"><img src="https://img.shields.io/badge/Email-292638?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Discord-.m1ch4l-292638?style=for-the-badge&logo=discord&logoColor=C4B5FD" alt="Discord: .m1ch4l" />
+  <img src="https://img.shields.io/badge/Discord%20%C2%B7%20.m1ch4l-292638?style=for-the-badge&logo=discord&logoColor=C4B5FD" alt="Discord: .m1ch4l" />
   <a href="https://www.instagram.com/b_michal_9/"><img src="https://img.shields.io/badge/Instagram-292638?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
   <a href="https://www.facebook.com/profile.php?id=100008968214065"><img src="https://img.shields.io/badge/Facebook-292638?style=for-the-badge&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
 </p>
