@@ -24,19 +24,19 @@
 
 | Project | What it does |
 | :--- | :--- |
+| 📱 **NoteMobile** | An offline-first Android notes app built with React Native, Expo, and SQLite. Markdown, checklists, PDF export, and customizable themes. [Source](https://github.com/M1CH4L9/NoteMobile) · [Download APK](https://github.com/M1CH4L9/NoteMobile/releases/latest) |
 | 📝 **notatnikpja** | An Astro and PostgreSQL notes platform with Markdown, user accounts, and sharing. [Live site](https://website-notes-psi.vercel.app/) · [Source](https://github.com/M1CH4L9/website-notes) |
 | 🎵 **Melody Guess** | A Next.js music guessing game built around Spotify playlists. [Website](https://melody-guess-lake.vercel.app/) · *Private source* |
 | 🔎 **Business Leads Scraper** | A TypeScript tool using the Google Places API to find businesses without websites and export leads to CSV. [Source](https://github.com/M1CH4L9/Google-maps-scraper) |
-| 📱 **NoteMobile** | An offline-first Android notes app built with React Native, Expo, and SQLite. Markdown, checklists, PDF export, and customizable themes. [Source](https://github.com/M1CH4L9/NoteMobile) · [Download APK](https://github.com/M1CH4L9/NoteMobile/releases/latest) |
 
 ## Connect with me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/micha%C5%82-berlak-b78aab389/"><img src="https://img.shields.io/badge/LinkedIn-37344C?style=flat-square&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/b_michal_9/"><img src="https://img.shields.io/badge/Instagram-37344C?style=flat-square&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/profile.php?id=100008968214065"><img src="https://img.shields.io/badge/Facebook-37344C?style=flat-square&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
-  <a href="mailto:michalber2005@gmail.com"><img src="https://img.shields.io/badge/Email-37344C?style=flat-square&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Discord-.m1ch4l-37344C?style=flat-square&logo=discord&logoColor=C4B5FD" alt="Discord: .m1ch4l" />
+  <a href="https://www.linkedin.com/in/micha%C5%82-berlak-b78aab389/"><img src="https://img.shields.io/badge/LinkedIn-292638?style=for-the-badge&logo=linkedin&logoColor=C4B5FD" alt="LinkedIn" /></a>
+  <a href="mailto:michalber2005@gmail.com"><img src="https://img.shields.io/badge/Email-292638?style=for-the-badge&logo=gmail&logoColor=C4B5FD" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Discord-.m1ch4l-292638?style=for-the-badge&logo=discord&logoColor=C4B5FD" alt="Discord: .m1ch4l" />
+  <a href="https://www.instagram.com/b_michal_9/"><img src="https://img.shields.io/badge/Instagram-292638?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/profile.php?id=100008968214065"><img src="https://img.shields.io/badge/Facebook-292638?style=for-the-badge&logo=facebook&logoColor=C4B5FD" alt="Facebook" /></a>
 </p>
 
 ---
